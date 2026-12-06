@@ -4,3 +4,93 @@
     box-sizing: border-box;
   font-family: "Inter", sans-serif;
 }
+/* shared class  */
+body{
+    max-width: 1600px;
+    background-color: white;
+}
+.content{
+    max-width: 1360px;
+    margin: 0 auto;
+}
+.primary-btn{
+    padding: 12px 16px;
+    color: white;
+    background-color: #469165FF;
+    font-weight: 600;
+    border-radius: 4px;
+    border: none;
+}
+.primary-btn:hover{
+    background-color: crimson;
+    cursor: pointer;
+}
+/* main class  */
+
+/* nav section  */
+.nav-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid red; */
+}
+.nav-content img{
+    padding: 16px;
+}
+.nav-center ul{
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+.nav-center li a{
+    text-decoration: none;
+    font-weight: 500;
+    color: black;
+}
+/* banner section */
+.banner-section{
+    padding: 115px 120px;
+    background-image: url(./assets/hero-bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+.banner-container{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+
+}
+.banner-btn{
+    padding: 8px 12px;
+    color: #469165FF;
+    border-radius: 30px;
+    border: none;
+}
+.banner-btn:hover{
+    background-color: rgb(212, 253, 5);
+    cursor: pointer;
+}
+.banner-btn-1{
+    background-color: transparent;
+    border: 1px solid white;
+}
+.banner-header-1{
+    font-size: 72px;
+    font-weight: 700;
+    color: white;
+}
+.banner-header-2{
+    font-size: 72px;
+    font-weight: 700;
+    color: #30B868;
+}
+.banner-container p{
+    color: white;
+    font-size: 18px;
+    /* line-height: 1.5; */
+}
