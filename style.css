@@ -144,3 +144,46 @@ body{
 .notes-cards p{
     color: #627382FF;
 }
+/* brain  */
+.brain{
+    padding: 120px 0;
+}
+.brain-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+/* .brain-image{
+    max-width: 600px;
+} */
+
+.brain-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 16px;
+}
+.brain-text .solution{
+    color: #469165FF;
+    font-weight: 500;
+}
+.brain-text h2{
+    font-size: 48px;
+    font-weight: 700;
+    color: #001931FF;
+    line-height: 1.2;
+}
+.brain-text .personal{
+    line-height: 1.3;
+    color: #627382;
+}
+.brain-list{
+    padding-top: 25px;
+}
+.brain-list ul, li{
+    list-style: none;
+    padding-bottom: 16px;
+    
+}
